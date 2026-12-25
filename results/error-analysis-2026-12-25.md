@@ -56,9 +56,24 @@ The pinned public repositories list the serialized weight files that correspond 
 
 Thus the TrOCR serialized weight file is approximately 171 times larger (decimal GB/MB, rounded metadata). This is storage footprint, not measured resident RAM or a parameter-count ratio. Model graph/config/tokenizer files, framework dependencies and cached duplicates are excluded. PaddleOCR's separate graph is about 218 kB. The Paddle weight SHA-256 in the publisher file page matches the archived run metadata.
 
-## 4. Peak CPU process memory: pending measurement
+## 4. Peak CPU process memory: matched supplementary profile
 
-The two original run metadata files record CPU/thread/backend and latency, but **not** peak process RSS. The proposal asks for peak process memory only if comparably measurable. Do not estimate RAM from weight bytes or claim the memory part of the hypothesis has been established. For a matched follow-up, use the exact pinned checkpoints and original preprocessing, CPU and batch size 1, the same pinned package versions, separate fresh Linux processes in a common Kaggle CPU environment, two configured inference threads, and the same fixed ordered training-only crop list (e.g. first 30 IDs plus three warm-up images, with duplicates removed). Capture model-file byte sizes and process peak RSS via Linux `resource.getrusage(RUSAGE_SELF).ru_maxrss` (KiB); record baseline/import/load/warmup/complete-stage high-water marks, environment and completed image counts. Report absolute RSS including framework overhead; high-water marks are cumulative, not stage-specific current RSS. Label as a supplementary short-workload profile rather than a measured full-test peak. Keep model loading/inference in separate processes to avoid cross-model allocations. Retain frozen test predictions and accuracy results unchanged.
+The original 1,115-crop runs recorded latency and accuracy but did not measure peak RSS. A separate [saved Kaggle CPU profile, version 1](https://www.kaggle.com/code/merhawitkahsaygidey/rxhandbd-ocr-cpu-ram-profile?scriptVersionId=387955830) completed successfully in 240.5 s on 2026-12-25. Both frozen checkpoints used their original preprocessing, package versions, CPU settings and batch size 1, in **separate fresh sequential processes in the same Kaggle worker** (Intel Xeon @ 2.20 GHz, four CPUs available, Python 3.13.18, Linux). Two inference threads were configured for each model, preserving framework-specific settings including Paddle's OMP_NUM_THREADS=1 and MKL-DNN FP32, and TrOCR's unset OMP setting. Public model files were downloaded before the processes ran. Both models warmed on the first three sorted training IDs (P1116–P1118) then processed 30 identical training crops (P1119–P1148), without touching the held-out test predictions. All 33 crop SHA-256 values match the official dataset stored in this repository, the recorded revisions and package/thread settings match the original benchmarks, and both completed 30/30 measured crops with zero blanks.
+
+| Supplementary resource metric | TrOCR | PaddleOCR |
+|---|---:|---:|
+| Actual serialized weight bytes | 1,333,384,464 | 7,772,315 |
+| Peak process RSS (KiB, Linux ru_maxrss) | 1,892,720 | 932,088 |
+| Peak process RSS (MiB) | 1,848.36 | 910.24 |
+| Current RSS after profile (MiB, /proc/self/status) | 1,827.82 | 910.65 |
+| Warmup images | 3 | 3 |
+| Profiled training images, complete | 30/30 | 30/30 |
+
+The serialized weight file was about 171.56× larger for TrOCR. Its observed peak process RSS was about 2.03× PaddleOCR's (PaddleOCR used 50.75% less by this measure), supporting the anticipated direction of the memory trade-off **for this specific workload**.
+
+Peak RSS is the cumulative process high-water mark from Linux `resource.getrusage(RUSAGE_SELF).ru_maxrss`, covering framework imports, model loading, warmup and 30-crop inference, not incremental RAM allocated solely to weights or an isolated inference-only peak. The initial `ru_maxrss` readings were 899,092 KiB in both subprocesses despite current RSS of 23,472 KiB, consistent with inherited pre-exec high-water accounting. Both final high-water values exceeded that shared baseline, so the final comparison is usable, but the early stage high-water values should not be interpreted as actual stage-specific peak memory. Linux's separate RSS counters can differ slightly (Paddle's final current RSS is 416 KiB above its recorded high-water mark); the table retains the raw measurements and reports the approximately twofold difference, not exact byte-level memory consumption. Each model ran once; input lengths, allocator/cache behavior, and longer workloads may change peak memory. This is a short matched training-only profile rather than a measured peak across all 1,115 test crops or a whole-system RAM measurement.
+
+Artifacts: [saved profile JSON](ram-profile-2026-12-25-v1/ocr_ram_profile.json), [reproducible notebook](../notebooks/ram_profile.ipynb). The original downloaded JSON SHA-256 is `3153ba16bb2e160dca72a88a3ef444cf99b040b54b53a374ec2e7265490222ec`; the original Kaggle notebook download SHA-256 is `970a57e2f6f21d98b4e3034c96c614010b10e0aff2265c9b82868fc21f8f5beb` (repository copy retains source and clears outputs and ephemeral metadata). Both the saved notebook outputs and committed Kaggle logs agree with the JSON.
 
 ## Reproduce
 

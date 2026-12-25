@@ -1,0 +1,349 @@
+{
+  "dataset_doi": "10.17632/dsb5r6vskg.3",
+  "scope": "supplementary fixed training-crop CPU profile; not full-test peak",
+  "method": "Fresh sequential subprocesses on same Kaggle Linux CPU; ru_maxrss (KiB) includes imports/load/warmup/inference; current RSS from /proc/self/status",
+  "samples": [
+    {
+      "id": "P1116.jpg",
+      "sha256": "36d3ec41b087fe34a210a2a20f3c0b368199468bd3157f7c3ccb00759ba57ac9"
+    },
+    {
+      "id": "P1117.jpg",
+      "sha256": "e029e5b9dea80eed0dbc24c0dde336563607d813599d2174a192dab195f7a256"
+    },
+    {
+      "id": "P1118.jpg",
+      "sha256": "a4ea3ed8445db12c133ce101eda012b6b3245a5916063d12afbfc874e9fc4097"
+    },
+    {
+      "id": "P1119.jpg",
+      "sha256": "4eda7d8dca0a5ee3cbdf5da61d27364e2ddecc49457662d902bdf0b400406b23"
+    },
+    {
+      "id": "P1120.jpg",
+      "sha256": "7dd121734dd918e3f932f59742c9277b19979d80131540bc1a4b6d189bfa4c73"
+    },
+    {
+      "id": "P1121.jpg",
+      "sha256": "3aaa64a0ad81b865f8d258eb0699daa733df4b9c0634fbb6150b9a6bfacb973d"
+    },
+    {
+      "id": "P1122.jpg",
+      "sha256": "075313e82a82044ba69e63a24753abb29e0fdc8cfcafcb592a04e397076fc5de"
+    },
+    {
+      "id": "P1123.jpg",
+      "sha256": "680f6d488e838a9d13f845c2cccdf93640cdffe3172e9c583c66bea472380578"
+    },
+    {
+      "id": "P1124.jpg",
+      "sha256": "6fd2ae1408dc94a1d675de3952e63fcd0734877cc517ee3b2799479b11576fae"
+    },
+    {
+      "id": "P1125.jpg",
+      "sha256": "4fca50a0c047e48e4daa2cc5d326e445ad5d94c6ea65c6f7d111ca658e7a7453"
+    },
+    {
+      "id": "P1126.jpg",
+      "sha256": "fe6fbaf03219673a26a062639065d19aa5bbabd7cdfd3c474f8e354e99a8262a"
+    },
+    {
+      "id": "P1127.jpg",
+      "sha256": "0d659c27752dbc754a98c6e016c197243768f2e44f9151760426766103d81e0a"
+    },
+    {
+      "id": "P1128.jpg",
+      "sha256": "c47dbeceb89fb005d4d10458a5d513fa8db0094ff50ac0909111dab522f201fc"
+    },
+    {
+      "id": "P1129.jpg",
+      "sha256": "b9334ab67f6245d9de451e00850f05c8b2b3f701164e41ddeb5268d500e1eb8d"
+    },
+    {
+      "id": "P1130.jpg",
+      "sha256": "ca86e1c30d4b03092a02587e6fe56ea25370356dbb17bb798b979f6f1bcc56a8"
+    },
+    {
+      "id": "P1131.jpg",
+      "sha256": "07588ebb5a6611c2aba2a529f58b08399991fad39a2913816f7b1d086af7da31"
+    },
+    {
+      "id": "P1132.jpg",
+      "sha256": "a3b482483ab56c12103f918fe7738e00c36313f8c6d1887b9a7e5cb4e4dd3478"
+    },
+    {
+      "id": "P1133.jpg",
+      "sha256": "0f3a5c0c0fba4682a0a009d2955da7c314248a5129a808fd2d577fb942135946"
+    },
+    {
+      "id": "P1134.jpg",
+      "sha256": "137e18f198637487e1a7d39a23a7d640b91f5a281eea740bd18af791457903fc"
+    },
+    {
+      "id": "P1135.jpg",
+      "sha256": "40622799992af9f39daec1e00c071939448a1f8f442d98cad26e4d43e81bf51d"
+    },
+    {
+      "id": "P1136.jpg",
+      "sha256": "861dcb04905a8dbe5b82030967a43ab247a55d4f9a8c7b62627ca3aba149bf6f"
+    },
+    {
+      "id": "P1137.jpg",
+      "sha256": "603d443561f94c0c0eccd783ef41a8face14385234b4107f881ef06668517702"
+    },
+    {
+      "id": "P1138.jpg",
+      "sha256": "97afdfcb268c09c6c2851eddd4669361b743f4e294b587210c3f934265082552"
+    },
+    {
+      "id": "P1139.jpg",
+      "sha256": "8ca6061b9ab6993a3a359506b697b544d297251fff6e2d490bf3a42156ef7af0"
+    },
+    {
+      "id": "P1140.jpg",
+      "sha256": "48bd727160bed514a4c6fe9d9b070ebe93393a7f48e364bacf5e49a18254dd03"
+    },
+    {
+      "id": "P1141.jpg",
+      "sha256": "5cdebdf7d8f91c18d88125def4354816b2a421c22259265cbe8a2bc3764cb45e"
+    },
+    {
+      "id": "P1142.jpg",
+      "sha256": "140d64389ce6900b903a49c06522f82745ea584729c3d852cc4a697c010141c8"
+    },
+    {
+      "id": "P1143.jpg",
+      "sha256": "e4ee9471c3051ef924bfa192116f78e2f893980ff58c564959d6a4a616d698fb"
+    },
+    {
+      "id": "P1144.jpg",
+      "sha256": "8ba4199773a202530a531c60e9df4d3b6d5fb226f6b3318d4b58393c2b692459"
+    },
+    {
+      "id": "P1145.jpg",
+      "sha256": "97ca3ea1152a8028342132eb7f80be5997d093915bea25590cabd68cf8fda9a3"
+    },
+    {
+      "id": "P1146.jpg",
+      "sha256": "9d7ef412503dea5b704db7c057f6f38f738e4d9f496519b7927a507dbe38967e"
+    },
+    {
+      "id": "P1147.jpg",
+      "sha256": "91ec04932ddab8249a7043cf1e024babc9075d9c56fa4cc16752a507a50ce94f"
+    },
+    {
+      "id": "P1148.jpg",
+      "sha256": "57edbccf86b580947947a14cd45ca6b0c1991e43ffa0e2dc9097db8d59a45fbb"
+    }
+  ],
+  "profiles": {
+    "trocr": {
+      "model": "trocr",
+      "repo": "microsoft/trocr-base-handwritten",
+      "revision": "eaacaf452b06415df8f10bb6fad3a4c11e609406",
+      "weight_file": "model.safetensors",
+      "weight_bytes": 1333384464,
+      "weight_sha256": "25a40cddc7e6120140a3d5b9e3dd3878a92ada7b4f312953ab22edc19c2a5acc",
+      "versions": {
+        "torch": "2.11.0+cpu",
+        "transformers": "5.20.2"
+      },
+      "runtime": {
+        "torch_num_threads": 2,
+        "torch_num_interop_threads": 2
+      },
+      "device": "CPU",
+      "batch_size": 1,
+      "warmup_count": 3,
+      "completed_count": 30,
+      "blank_count": 0,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "affinity_cpu_count": 4,
+      "python": "3.13.18",
+      "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+      "thread_environment": {
+        "OMP_NUM_THREADS": null,
+        "MKL_NUM_THREADS": null,
+        "OPENBLAS_NUM_THREADS": null
+      },
+      "sample_ids": [
+        "P1116.jpg",
+        "P1117.jpg",
+        "P1118.jpg",
+        "P1119.jpg",
+        "P1120.jpg",
+        "P1121.jpg",
+        "P1122.jpg",
+        "P1123.jpg",
+        "P1124.jpg",
+        "P1125.jpg",
+        "P1126.jpg",
+        "P1127.jpg",
+        "P1128.jpg",
+        "P1129.jpg",
+        "P1130.jpg",
+        "P1131.jpg",
+        "P1132.jpg",
+        "P1133.jpg",
+        "P1134.jpg",
+        "P1135.jpg",
+        "P1136.jpg",
+        "P1137.jpg",
+        "P1138.jpg",
+        "P1139.jpg",
+        "P1140.jpg",
+        "P1141.jpg",
+        "P1142.jpg",
+        "P1143.jpg",
+        "P1144.jpg",
+        "P1145.jpg",
+        "P1146.jpg",
+        "P1147.jpg",
+        "P1148.jpg"
+      ],
+      "stages": {
+        "baseline": {
+          "peak_rss_kib": 899092,
+          "current_rss_kib": 23472
+        },
+        "after_import": {
+          "peak_rss_kib": 899092,
+          "current_rss_kib": 512212
+        },
+        "after_load": {
+          "peak_rss_kib": 899092,
+          "current_rss_kib": 551856
+        },
+        "after_warmup": {
+          "peak_rss_kib": 1892716,
+          "current_rss_kib": 1872792
+        },
+        "after_10_crops": {
+          "peak_rss_kib": 1892716,
+          "current_rss_kib": 1872792
+        },
+        "after_20_crops": {
+          "peak_rss_kib": 1892720,
+          "current_rss_kib": 1871684
+        },
+        "after_30_crops": {
+          "peak_rss_kib": 1892720,
+          "current_rss_kib": 1871684
+        },
+        "after_profile": {
+          "peak_rss_kib": 1892720,
+          "current_rss_kib": 1871684
+        }
+      },
+      "elapsed_seconds": 85.55648230499997
+    },
+    "paddleocr": {
+      "model": "paddleocr",
+      "repo": "PaddlePaddle/en_PP-OCRv5_mobile_rec",
+      "revision": "267c36e24c331595590fe7bd72bde2436fd286f2",
+      "weight_file": "inference.pdiparams",
+      "weight_bytes": 7772315,
+      "weight_sha256": "3ec8a97ed6cefe8568d3e2ee90bb193299b566a7661aa4fd52d224b96b59f66b",
+      "versions": {
+        "paddlepaddle": "3.2.0",
+        "paddleocr": "3.3.1",
+        "paddlex": "3.3.1",
+        "numpy": "2.1.3",
+        "langchain": "0.3.27",
+        "langchain-core": "0.3.79",
+        "langchain-community": "0.3.27",
+        "langchain-openai": "0.3.35"
+      },
+      "runtime": {
+        "cpu_threads": 2,
+        "enable_mkldnn": true,
+        "precision": "fp32",
+        "enable_hpi": false
+      },
+      "device": "CPU",
+      "batch_size": 1,
+      "warmup_count": 3,
+      "completed_count": 30,
+      "blank_count": 0,
+      "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+      "affinity_cpu_count": 4,
+      "python": "3.13.18",
+      "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+      "thread_environment": {
+        "OMP_NUM_THREADS": "1",
+        "MKL_NUM_THREADS": null,
+        "OPENBLAS_NUM_THREADS": null
+      },
+      "sample_ids": [
+        "P1116.jpg",
+        "P1117.jpg",
+        "P1118.jpg",
+        "P1119.jpg",
+        "P1120.jpg",
+        "P1121.jpg",
+        "P1122.jpg",
+        "P1123.jpg",
+        "P1124.jpg",
+        "P1125.jpg",
+        "P1126.jpg",
+        "P1127.jpg",
+        "P1128.jpg",
+        "P1129.jpg",
+        "P1130.jpg",
+        "P1131.jpg",
+        "P1132.jpg",
+        "P1133.jpg",
+        "P1134.jpg",
+        "P1135.jpg",
+        "P1136.jpg",
+        "P1137.jpg",
+        "P1138.jpg",
+        "P1139.jpg",
+        "P1140.jpg",
+        "P1141.jpg",
+        "P1142.jpg",
+        "P1143.jpg",
+        "P1144.jpg",
+        "P1145.jpg",
+        "P1146.jpg",
+        "P1147.jpg",
+        "P1148.jpg"
+      ],
+      "stages": {
+        "baseline": {
+          "peak_rss_kib": 899092,
+          "current_rss_kib": 23472
+        },
+        "after_import": {
+          "peak_rss_kib": 899092,
+          "current_rss_kib": 822236
+        },
+        "after_load": {
+          "peak_rss_kib": 899092,
+          "current_rss_kib": 879784
+        },
+        "after_warmup": {
+          "peak_rss_kib": 924536,
+          "current_rss_kib": 925048
+        },
+        "after_10_crops": {
+          "peak_rss_kib": 927352,
+          "current_rss_kib": 927752
+        },
+        "after_20_crops": {
+          "peak_rss_kib": 932088,
+          "current_rss_kib": 932504
+        },
+        "after_30_crops": {
+          "peak_rss_kib": 932088,
+          "current_rss_kib": 932504
+        },
+        "after_profile": {
+          "peak_rss_kib": 932088,
+          "current_rss_kib": 932504
+        }
+      },
+      "elapsed_seconds": 1.2945167689999835
+    }
+  }
+}

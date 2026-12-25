@@ -27,7 +27,7 @@ WER can exceed 100% because edit distance includes inserted words. Complete proc
 
 - Unicode NFC, trimmed/collapsed whitespace; case, digits, punctuation, decimals and units preserved. Runtime errors and blank outputs would count as empty predictions.
 - Paired crop-level bootstrap does not adjust for dependence among crops from the same prescription or writer. No group-level identifiers are used here.
-- Recognition is on word crops, not full prescriptions; no clinical reliability is established. Domain-specific error taxonomy and comparably measured peak memory/model size are follow-up analysis rather than results of these timed runs.
+- Recognition is on word crops, not full prescriptions; no clinical reliability is established. [Domain-specific error taxonomy and supplementary model size/peak memory analysis](error-analysis-2026-12-25.md) are now available; these are follow-up results, not measurements of peak memory during the original timed runs. The matched 30-training-crop RAM profile recorded 1,848.36 MiB (TrOCR) versus 910.24 MiB (PaddleOCR), supporting the anticipated direction of the memory trade-off for this workload.
 - [TrOCR prediction CSV](trocr-2026-12-25-v1/trocr_predictions.csv), [TrOCR metadata](trocr-2026-12-25-v1/trocr_run_metadata.json), [PaddleOCR prediction CSV](paddleocr-2026-12-25-v2/paddleocr_predictions.csv), [PaddleOCR metadata](paddleocr-2026-12-25-v2/paddleocr_run_metadata.json), [machine-readable comparison](comparison-2026-12-25.json).
 - Reproduce the paired analysis from the repository root:
 
