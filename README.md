@@ -13,13 +13,20 @@ CSE Group 7 research: compare frozen pretrained TrOCR and PaddleOCR recognition 
 1. Attach the official RxHandBD v3 ML archive or extracted folder as a Kaggle input.
 2. Open the TrOCR notebook, enable internet for the public model, select CPU, and run cells in order.
 3. Confirm the manifest contains 4,463 train images and 1,115 test images. The notebook records the model revision, versions, and device, warms on training images, then evaluates the held-out test set at batch size 1.
-4. Download `trocr_predictions.csv` and `trocr_run_metadata.json` from Output → `/kaggle/working` before ending the session. Store outputs together by run.
+4. Use **Save Version → Save & Run All (Commit)** to preserve outputs after the session expires. From the completed version’s Output tab, download `trocr_predictions.csv` and `trocr_run_metadata.json`. Store both files together by run.
 
 ## Benchmark tracking
 
 - [x] TrOCR dataset loading and inference completed in Kaggle (1,115 outputs; all status `ok` in the first verified run).
-- [ ] Preserve regenerated TrOCR prediction artifacts.
+- [x] Preserve verified TrOCR predictions and run metadata from Kaggle version 1 (2026-12-25).
 - [ ] Run the frozen PaddleOCR recognition model on the identical test split.
 - [ ] Compare coverage, errors, CER, WER, exact match and latency. Match hardware, batch size and relevant runtime configuration for any latency comparison.
 
 The number of successful inference calls is not recognition accuracy.
+
+## Saved TrOCR run
+
+- [Kaggle notebook, version 1 (2026-12-25)](https://www.kaggle.com/code/merhawitkahsaygidey/notebook4aacca524c?scriptVersionId=387915710), named TrOCR CPU - complete test benchmark.
+- [Prediction CSV](results/trocr-2026-12-25-v1/trocr_predictions.csv) and [run metadata JSON](results/trocr-2026-12-25-v1/trocr_run_metadata.json). Both are unchanged exports from the same saved version.
+- Validated all 1,115 distinct test IDs and their exact reference labels against the official ML test split. Status counts: 1,115 ok, 0 blank, 0 inference errors, 0 invalid source. CPU, batch size 1. Mean inference latency 2,469.20 ms; median 2,479.75 ms (includes preprocessing, generation and decoding, excludes image file decoding). Recognition accuracy metrics are a separate evaluation step.
+- Metadata records model revision, package versions, loaded generation config and hardware/thread settings.
