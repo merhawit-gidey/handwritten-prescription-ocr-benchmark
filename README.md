@@ -23,7 +23,8 @@ CSE Group 7 research: compare frozen pretrained TrOCR and PaddleOCR recognition 
 - [x] Preserve verified TrOCR predictions and run metadata from Kaggle version 1 (2026-12-25).
 - [x] Run the frozen PaddleOCR recognition model on the identical test split.
 - [x] Compare coverage, processing failures, pooled CER, WER, exact match, observed latency and directional paired bootstrap. See [comparison report](results/comparison-2026-12-25.md).
-- [ ] Complete domain-specific error categorization and comparably measured model-size/memory analysis.
+- [x] Character-level and available domain-specific error categorization, plus pinned weight-file size comparison. See [error analysis](results/error-analysis-2026-12-25.md).
+- [ ] Measure comparable peak CPU process memory in a separate matched profiling run; original inference runs did not capture peak RSS.
 
 The number of successful inference calls is not recognition accuracy.
 

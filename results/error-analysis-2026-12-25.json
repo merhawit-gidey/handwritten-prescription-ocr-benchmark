@@ -1,0 +1,484 @@
+{
+  "method": "NFC and collapsed whitespace; minimum character Levenshtein alignment, diagonal/deletion/insertion ties; descriptive only. Numeric strings are text, not clinical dose annotations.",
+  "trocr": {
+    "crops": 1115,
+    "reference_characters": 7325,
+    "character_edits": {
+      "substitutions": 2751,
+      "insertions": 2652,
+      "deletions": 114
+    },
+    "crop_counts": {
+      "fewer_tokens": 23,
+      "mismatch": 1027,
+      "more_tokens": 725,
+      "space_deletion": 10,
+      "space_insertion": 577
+    },
+    "similar_character_substitutions": [
+      {
+        "reference_character": "c",
+        "predicted_character": "e",
+        "count": 15
+      },
+      {
+        "reference_character": "u",
+        "predicted_character": "n",
+        "count": 15
+      },
+      {
+        "reference_character": "l",
+        "predicted_character": "1",
+        "count": 11
+      },
+      {
+        "reference_character": "o",
+        "predicted_character": "0",
+        "count": 10
+      },
+      {
+        "reference_character": "e",
+        "predicted_character": "c",
+        "count": 7
+      },
+      {
+        "reference_character": "0",
+        "predicted_character": "o",
+        "count": 6
+      },
+      {
+        "reference_character": "O",
+        "predicted_character": "0",
+        "count": 3
+      },
+      {
+        "reference_character": "e",
+        "predicted_character": "C",
+        "count": 2
+      },
+      {
+        "reference_character": "n",
+        "predicted_character": "u",
+        "count": 2
+      },
+      {
+        "reference_character": "C",
+        "predicted_character": "E",
+        "count": 1
+      },
+      {
+        "reference_character": "C",
+        "predicted_character": "e",
+        "count": 1
+      },
+      {
+        "reference_character": "N",
+        "predicted_character": "u",
+        "count": 1
+      }
+    ],
+    "most_frequent_substitutions": [
+      {
+        "reference_character": "n",
+        "predicted_character": ".",
+        "count": 42
+      },
+      {
+        "reference_character": "e",
+        "predicted_character": " ",
+        "count": 40
+      },
+      {
+        "reference_character": "i",
+        "predicted_character": " ",
+        "count": 37
+      },
+      {
+        "reference_character": "C",
+        "predicted_character": "c",
+        "count": 36
+      },
+      {
+        "reference_character": "a",
+        "predicted_character": " ",
+        "count": 32
+      },
+      {
+        "reference_character": "N",
+        "predicted_character": "n",
+        "count": 31
+      },
+      {
+        "reference_character": "a",
+        "predicted_character": "o",
+        "count": 31
+      },
+      {
+        "reference_character": "a",
+        "predicted_character": "e",
+        "count": 28
+      },
+      {
+        "reference_character": "r",
+        "predicted_character": "s",
+        "count": 28
+      },
+      {
+        "reference_character": "r",
+        "predicted_character": ".",
+        "count": 27
+      },
+      {
+        "reference_character": "l",
+        "predicted_character": ".",
+        "count": 26
+      },
+      {
+        "reference_character": "M",
+        "predicted_character": "m",
+        "count": 24
+      },
+      {
+        "reference_character": "x",
+        "predicted_character": ".",
+        "count": 24
+      },
+      {
+        "reference_character": "l",
+        "predicted_character": " ",
+        "count": 23
+      },
+      {
+        "reference_character": "l",
+        "predicted_character": "i",
+        "count": 23
+      },
+      {
+        "reference_character": "o",
+        "predicted_character": " ",
+        "count": 23
+      },
+      {
+        "reference_character": "o",
+        "predicted_character": "a",
+        "count": 21
+      },
+      {
+        "reference_character": "n",
+        "predicted_character": "m",
+        "count": 20
+      },
+      {
+        "reference_character": "u",
+        "predicted_character": "e",
+        "count": 18
+      },
+      {
+        "reference_character": "u",
+        "predicted_character": " ",
+        "count": 17
+      }
+    ],
+    "numeric_text": {
+      "reference_crops": 48,
+      "number_list_exact": 22,
+      "number_list_mismatch": 26,
+      "decimal_reference_crops": 0,
+      "unit_pattern_reference_crops": 0
+    },
+    "illustrative_numeric_errors": [
+      {
+        "id": "P0017.jpg",
+        "reference": "Traxy 500",
+        "prediction": "Treasury 1,1500s",
+        "reference_numbers": [
+          "500"
+        ],
+        "prediction_numbers": [
+          "1,1500"
+        ]
+      },
+      {
+        "id": "P0068.jpg",
+        "reference": "Rudi 120",
+        "prediction": "profend set",
+        "reference_numbers": [
+          "120"
+        ],
+        "prediction_numbers": []
+      },
+      {
+        "id": "P0070.jpg",
+        "reference": "Indever 10",
+        "prediction": "6 Cesselnut",
+        "reference_numbers": [
+          "10"
+        ],
+        "prediction_numbers": [
+          "6"
+        ]
+      },
+      {
+        "id": "P0184.jpg",
+        "reference": "Nexum Mups 20",
+        "prediction": "Nexe sweeps to",
+        "reference_numbers": [
+          "20"
+        ],
+        "prediction_numbers": []
+      },
+      {
+        "id": "P0190.jpg",
+        "reference": "Rosuva 5",
+        "prediction": "zoomingo 20",
+        "reference_numbers": [
+          "5"
+        ],
+        "prediction_numbers": [
+          "20"
+        ]
+      }
+    ]
+  },
+  "paddleocr": {
+    "crops": 1115,
+    "reference_characters": 7325,
+    "character_edits": {
+      "substitutions": 2218,
+      "insertions": 102,
+      "deletions": 1849
+    },
+    "crop_counts": {
+      "fewer_tokens": 84,
+      "mismatch": 1009,
+      "more_tokens": 28,
+      "space_deletion": 63,
+      "space_insertion": 4
+    },
+    "similar_character_substitutions": [
+      {
+        "reference_character": "c",
+        "predicted_character": "e",
+        "count": 13
+      },
+      {
+        "reference_character": "n",
+        "predicted_character": "u",
+        "count": 12
+      },
+      {
+        "reference_character": "e",
+        "predicted_character": "c",
+        "count": 9
+      },
+      {
+        "reference_character": "l",
+        "predicted_character": "1",
+        "count": 7
+      },
+      {
+        "reference_character": "o",
+        "predicted_character": "0",
+        "count": 6
+      },
+      {
+        "reference_character": "0",
+        "predicted_character": "o",
+        "count": 5
+      },
+      {
+        "reference_character": "e",
+        "predicted_character": "C",
+        "count": 4
+      },
+      {
+        "reference_character": "u",
+        "predicted_character": "n",
+        "count": 4
+      },
+      {
+        "reference_character": "u",
+        "predicted_character": "N",
+        "count": 2
+      },
+      {
+        "reference_character": "E",
+        "predicted_character": "c",
+        "count": 1
+      },
+      {
+        "reference_character": "N",
+        "predicted_character": "u",
+        "count": 1
+      },
+      {
+        "reference_character": "c",
+        "predicted_character": "E",
+        "count": 1
+      },
+      {
+        "reference_character": "n",
+        "predicted_character": "U",
+        "count": 1
+      }
+    ],
+    "most_frequent_substitutions": [
+      {
+        "reference_character": "o",
+        "predicted_character": "e",
+        "count": 39
+      },
+      {
+        "reference_character": "a",
+        "predicted_character": "o",
+        "count": 29
+      },
+      {
+        "reference_character": "a",
+        "predicted_character": "e",
+        "count": 27
+      },
+      {
+        "reference_character": "e",
+        "predicted_character": "a",
+        "count": 27
+      },
+      {
+        "reference_character": "e",
+        "predicted_character": "i",
+        "count": 23
+      },
+      {
+        "reference_character": "t",
+        "predicted_character": "h",
+        "count": 23
+      },
+      {
+        "reference_character": "o",
+        "predicted_character": "a",
+        "count": 22
+      },
+      {
+        "reference_character": "e",
+        "predicted_character": "o",
+        "count": 21
+      },
+      {
+        "reference_character": "l",
+        "predicted_character": "d",
+        "count": 21
+      },
+      {
+        "reference_character": "x",
+        "predicted_character": "y",
+        "count": 19
+      },
+      {
+        "reference_character": "e",
+        "predicted_character": "u",
+        "count": 18
+      },
+      {
+        "reference_character": "n",
+        "predicted_character": "h",
+        "count": 18
+      },
+      {
+        "reference_character": "l",
+        "predicted_character": "i",
+        "count": 16
+      },
+      {
+        "reference_character": "n",
+        "predicted_character": "r",
+        "count": 16
+      },
+      {
+        "reference_character": "o",
+        "predicted_character": "n",
+        "count": 15
+      },
+      {
+        "reference_character": "a",
+        "predicted_character": "i",
+        "count": 13
+      },
+      {
+        "reference_character": "c",
+        "predicted_character": "e",
+        "count": 13
+      },
+      {
+        "reference_character": "c",
+        "predicted_character": "l",
+        "count": 13
+      },
+      {
+        "reference_character": "o",
+        "predicted_character": "s",
+        "count": 13
+      },
+      {
+        "reference_character": "r",
+        "predicted_character": "h",
+        "count": 13
+      }
+    ],
+    "numeric_text": {
+      "reference_crops": 48,
+      "number_list_exact": 5,
+      "number_list_mismatch": 43,
+      "decimal_reference_crops": 0,
+      "unit_pattern_reference_crops": 0
+    },
+    "illustrative_numeric_errors": [
+      {
+        "id": "P0017.jpg",
+        "reference": "Traxy 500",
+        "prediction": "Bhar )",
+        "reference_numbers": [
+          "500"
+        ],
+        "prediction_numbers": []
+      },
+      {
+        "id": "P0068.jpg",
+        "reference": "Rudi 120",
+        "prediction": "Aed",
+        "reference_numbers": [
+          "120"
+        ],
+        "prediction_numbers": []
+      },
+      {
+        "id": "P0070.jpg",
+        "reference": "Indever 10",
+        "prediction": "3",
+        "reference_numbers": [
+          "10"
+        ],
+        "prediction_numbers": [
+          "3"
+        ]
+      },
+      {
+        "id": "P0157.jpg",
+        "reference": "Trilock 10",
+        "prediction": "Frilak",
+        "reference_numbers": [
+          "10"
+        ],
+        "prediction_numbers": []
+      },
+      {
+        "id": "P0171.jpg",
+        "reference": "Trilock 10",
+        "prediction": "Trli",
+        "reference_numbers": [
+          "10"
+        ],
+        "prediction_numbers": []
+      }
+    ]
+  }
+}
