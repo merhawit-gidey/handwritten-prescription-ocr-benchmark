@@ -5,7 +5,7 @@ CSE Group 7 research: compare frozen pretrained TrOCR and PaddleOCR recognition 
 ## Repository layout
 
 - `notebooks/trocr_benchmark.ipynb`: exported Kaggle notebook source, with execution outputs cleared for readable history.
-- `notebooks/paddleocr_benchmark.ipynb`: recognition-only PaddleOCR benchmark notebook (saved Kaggle run pending verification).
+- `notebooks/paddleocr_benchmark.ipynb`: recognition-only PaddleOCR benchmark notebook; successful saved Kaggle version 2, outputs cleared.
 - `scripts/compare_ocr.py`: paired comparison, pooled CER/WER, exact match, latency and fixed-seed paired bootstrap.
 - `data/RxHandBD-ML/`: original extracted train/test images and labels; see [dataset attribution](data/README.md).
 - `results/`: versioned prediction CSVs and run metadata.
@@ -21,8 +21,9 @@ CSE Group 7 research: compare frozen pretrained TrOCR and PaddleOCR recognition 
 
 - [x] TrOCR dataset loading and inference completed in Kaggle (1,115 outputs; all status `ok` in the first verified run).
 - [x] Preserve verified TrOCR predictions and run metadata from Kaggle version 1 (2026-12-25).
-- [ ] Run the frozen PaddleOCR recognition model on the identical test split.
-- [ ] Compare coverage, errors, CER, WER, exact match and latency. Match hardware, batch size and relevant runtime configuration for any latency comparison.
+- [x] Run the frozen PaddleOCR recognition model on the identical test split.
+- [x] Compare coverage, processing failures, pooled CER, WER, exact match, observed latency and directional paired bootstrap. See [comparison report](results/comparison-2026-12-25.md).
+- [ ] Complete domain-specific error categorization and comparably measured model-size/memory analysis.
 
 The number of successful inference calls is not recognition accuracy.
 
@@ -35,4 +36,4 @@ The number of successful inference calls is not recognition accuracy.
 
 ## PaddleOCR setup
 
-See the [private PaddleOCR Kaggle notebook](https://www.kaggle.com/code/merhawitkahsaygidey/rxhandbd-paddleocr-cpu-benchmark/edit). The benchmark uses frozen `en_PP-OCRv5_mobile_rec`, CPU with two inference threads, batch size 1, the same official splits, and a training-only BGR input preflight. Run outputs are pending verification.
+See the [private PaddleOCR Kaggle notebook](https://www.kaggle.com/code/merhawitkahsaygidey/rxhandbd-paddleocr-cpu-benchmark/edit). The benchmark uses frozen `en_PP-OCRv5_mobile_rec`, CPU with two inference threads, batch size 1, the same official splits, and a training-only BGR input preflight. Version 1 failed importing legacy LangChain modules; version 2 fixed the isolated Kaggle dependency pins without changing model or inference settings. [Verified PaddleOCR predictions and metadata](results/paddleocr-2026-12-25-v2/) contain 1,115 successful and paired test rows. [Comparison report](results/comparison-2026-12-25.md) and [JSON](results/comparison-2026-12-25.json) document the results, hypothesis test, and latency comparability limitations.

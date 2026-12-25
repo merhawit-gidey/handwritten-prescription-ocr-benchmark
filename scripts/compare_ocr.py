@@ -58,7 +58,9 @@ def score(rows, ids):
             if not math.isfinite(ms) or ms <= 0:
                 raise ValueError("Invalid latency")
             latency.append(ms)
+    failures = sum(rows[k]["status"] != "ok" for k in ids)
     return {"scored_crops":len(ids),"status_counts":dict(Counter(r["status"] for r in rows.values())),
+            "failed_attempts":failures,"processing_failure_rate_pct":100*failures/len(ids),
             "pooled_cer_pct":100*sum(ce)/sum(chars),"pooled_wer_pct":100*sum(we)/sum(words),
             "exact_match_pct":100*sum(exact)/len(ids),"mean_ms":statistics.mean(latency) if latency else None,
             "p50_ms":percentile(latency,.50),"p95_ms":percentile(latency,.95),

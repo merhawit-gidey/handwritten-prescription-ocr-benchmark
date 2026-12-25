@@ -1,0 +1,40 @@
+{
+  "dataset_doi": "10.17632/dsb5r6vskg.3",
+  "archive_sha256": null,
+  "model": "en_PP-OCRv5_mobile_rec",
+  "model_repo": "PaddlePaddle/en_PP-OCRv5_mobile_rec",
+  "revision": "267c36e24c331595590fe7bd72bde2436fd286f2",
+  "model_file_sha256": {
+    "inference.yml": "27e91d0582f40168aa218303c76e184bc78fa7a5d105aad0cfbad8458b441067",
+    "inference.json": "fd1b6ec722ea841a72d3ba43e527df1d1066d5d7808e0503ee3eec7265188753",
+    "inference.pdiparams": "3ec8a97ed6cefe8568d3e2ee90bb193299b566a7661aa4fd52d224b96b59f66b"
+  },
+  "paddleocr": "3.3.1",
+  "paddlepaddle": "3.2.0",
+  "paddlex": "3.3.1",
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "python": "3.13.18",
+  "platform": "Linux-6.18.67+-x86_64-with-glibc2.39",
+  "cpu_model": "Intel(R) Xeon(R) CPU @ 2.20GHz",
+  "logical_cpu_count": 4,
+  "affinity_cpu_count": 4,
+  "cpu_threads": 2,
+  "device": "CPU",
+  "batch_size": 1,
+  "precision": "fp32",
+  "enable_hpi": false,
+  "enable_mkldnn": true,
+  "thread_environment": {
+    "OMP_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": null,
+    "OPENBLAS_NUM_THREADS": null
+  },
+  "timing_boundary": "in-memory PIL RGB to recognized text and score; includes BGR conversion; excludes image decode",
+  "train_warmup_images": 3,
+  "channel_adapter_preflight": true,
+  "test_rows": 1115,
+  "status_counts": {
+    "ok": 1115
+  }
+}
