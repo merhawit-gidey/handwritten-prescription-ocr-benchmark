@@ -1,4 +1,4 @@
-# Comparative OCR benchmark — 2026-12-25
+# Comparative OCR benchmark - 2026-12-25
 
 Both frozen recognition-only checkpoints were evaluated on the identical official RxHandBD v3 ML test split (1,115 crops); all IDs and exact reference labels were checked against the local dataset. No test crop was excluded. No model was fine-tuned.
 
