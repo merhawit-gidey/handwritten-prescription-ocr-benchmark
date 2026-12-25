@@ -5,6 +5,8 @@ CSE Group 7 research: compare frozen pretrained TrOCR and PaddleOCR recognition 
 ## Repository layout
 
 - `notebooks/trocr_benchmark.ipynb`: exported Kaggle notebook source, with execution outputs cleared for readable history.
+- `notebooks/paddleocr_benchmark.ipynb`: recognition-only PaddleOCR benchmark notebook (saved Kaggle run pending verification).
+- `scripts/compare_ocr.py`: paired comparison, pooled CER/WER, exact match, latency and fixed-seed paired bootstrap.
 - `data/RxHandBD-ML/`: original extracted train/test images and labels; see [dataset attribution](data/README.md).
 - `results/`: versioned prediction CSVs and run metadata.
 
@@ -30,3 +32,7 @@ The number of successful inference calls is not recognition accuracy.
 - [Prediction CSV](results/trocr-2026-12-25-v1/trocr_predictions.csv) and [run metadata JSON](results/trocr-2026-12-25-v1/trocr_run_metadata.json). Both are unchanged exports from the same saved version.
 - Validated all 1,115 distinct test IDs and their exact reference labels against the official ML test split. Status counts: 1,115 ok, 0 blank, 0 inference errors, 0 invalid source. CPU, batch size 1. Mean inference latency 2,469.20 ms; median 2,479.75 ms (includes preprocessing, generation and decoding, excludes image file decoding). Recognition accuracy metrics are a separate evaluation step.
 - Metadata records model revision, package versions, loaded generation config and hardware/thread settings.
+
+## PaddleOCR setup
+
+See the [private PaddleOCR Kaggle notebook](https://www.kaggle.com/code/merhawitkahsaygidey/rxhandbd-paddleocr-cpu-benchmark/edit). The benchmark uses frozen `en_PP-OCRv5_mobile_rec`, CPU with two inference threads, batch size 1, the same official splits, and a training-only BGR input preflight. Run outputs are pending verification.
